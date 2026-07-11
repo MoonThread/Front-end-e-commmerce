@@ -1,0 +1,76 @@
+/* ==========================================================================
+   base.css — Reset + Design Tokens (variables CSS)
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Couleurs */
+  --color-ink: #16241F;        /* texte principal, vert très foncé */
+  --color-ink-soft: #4A5750;   /* texte secondaire */
+  --color-paper: #F1F3EC;      /* fond de page, blanc cassé teinté sauge */
+  --color-surface: #FFFFFF;    /* fond des cartes */
+  --color-line: #DDE3D9;       /* bordures discrètes */
+  --color-brand: #1F6F5C;      /* vert émeraude — marque, liens, boutons principaux */
+  --color-brand-dark: #16513F;
+  --color-accent: #E2A73E;     /* ambre — CTA, promos, badges */
+  --color-accent-dark: #C68A28;
+  --color-error: #C0392B;
+
+  /* Typographie */
+  --font-display: 'Sora', sans-serif;   /* titres */
+  --font-body: 'Inter', sans-serif;     /* texte courant */
+
+  /* Échelle d'espacement (8px base) */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 4.5rem;
+
+  /* Rayons & ombres */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --shadow-sm: 0 1px 3px rgba(22, 36, 31, 0.08);
+  --shadow-md: 0 8px 24px rgba(22, 36, 31, 0.10);
+
+  /* Largeur de contenu */
+  --container-width: 1200px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  background-color: var(--color-paper);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+a { color: inherit; text-decoration: none; }
+button { font-family: var(--font-body); cursor: pointer; border: none; background: none; }
+img { max-width: 100%; display: block; }
+ul { list-style: none; }
+
+/* Focus visible clavier — accessibilité */
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 var(--space-3);
+}

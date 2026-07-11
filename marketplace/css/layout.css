@@ -1,0 +1,34 @@
+/* ==========================================================================
+   layout.css — Structure générale des pages (grands blocs)
+   ========================================================================== */
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1; /* pousse le footer en bas même si la page a peu de contenu */
+}
+
+.section {
+  padding: var(--space-6) 0;
+}
+
+.section__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-4);
+}
+
+.section__header h2 {
+  font-size: 1.75rem;
+}
+
+.section__link {
+  font-weight: 600;
+  color: var(--color-brand);
+  white-space: nowrap;
+}

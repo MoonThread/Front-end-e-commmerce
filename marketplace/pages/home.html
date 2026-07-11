@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marketplace — Accueil</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages/home.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <div id="navbar"></div>
+
+  <main>
+
+    <!-- ================= HERO BANNER ================= -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <span class="hero__eyebrow">Nouveau sur Marketplace</span>
+          <h1 class="hero__title">Trouvez des produits uniques, <br> vendus par de vraies personnes.</h1>
+          <p class="hero__subtitle">
+            Des milliers de vendeurs indépendants. Des objets faits main,
+            reconditionnés ou de collection, à un clic de chez vous.
+          </p>
+          <div class="hero__actions">
+            <a href="/pages/products.html" class="btn btn--primary">Découvrir les produits</a>
+            <a href="/pages/seller/dashboard.html" class="btn btn--ghost">Devenir vendeur</a>
+          </div>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__card hero__card--1">🛍️</div>
+          <div class="hero__card hero__card--2">📦</div>
+          <div class="hero__card hero__card--3">⭐</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CATEGORIES ================= -->
+    <section class="section categories">
+      <div class="container">
+        <div class="section__header">
+          <h2>Catégories populaires</h2>
+          <a href="/pages/products.html" class="section__link">Voir tout →</a>
+        </div>
+
+        <div class="categories__grid" id="categories-grid">
+          <!-- Injecté dynamiquement par product.js — squelette statique ci-dessous pour la démo -->
+          <a href="/pages/products.html?category=mode" class="category-card">
+            <span class="category-card__icon">👗</span>
+            <span class="category-card__name">Mode</span>
+          </a>
+          <a href="/pages/products.html?category=maison" class="category-card">
+            <span class="category-card__icon">🏠</span>
+            <span class="category-card__name">Maison &amp; Déco</span>
+          </a>
+          <a href="/pages/products.html?category=electronique" class="category-card">
+            <span class="category-card__icon">💻</span>
+            <span class="category-card__name">Électronique</span>
+          </a>
+          <a href="/pages/products.html?category=beaute" class="category-card">
+            <span class="category-card__icon">💄</span>
+            <span class="category-card__name">Beauté</span>
+          </a>
+          <a href="/pages/products.html?category=sport" class="category-card">
+            <span class="category-card__icon">🏀</span>
+            <span class="category-card__name">Sport</span>
+          </a>
+          <a href="/pages/products.html?category=artisanat" class="category-card">
+            <span class="category-card__icon">🎨</span>
+            <span class="category-card__name">Artisanat</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURED PRODUCTS ================= -->
+    <section class="section featured">
+      <div class="container">
+        <div class="section__header">
+          <h2>Produits vedettes</h2>
+          <a href="/pages/products.html" class="section__link">Voir tout →</a>
+        </div>
+
+        <!-- État de chargement (affiché pendant le fetch réel) -->
+        <div class="loader" id="featured-loader" hidden>
+          <div class="loader__spinner"></div>
+          <p>Chargement des produits...</p>
+        </div>
+
+        <!-- État vide (si l'API ne renvoie rien) -->
+        <div class="empty-state" id="featured-empty" hidden>
+          <p>Aucun produit à afficher pour le moment.</p>
+        </div>
+
+        <div class="products-grid" id="featured-products-grid">
+          <!-- squelette statique — sera remplacé par product.js via fetch de l'API -->
+          <article class="product-card">
+            <div class="product-card__image" style="background:linear-gradient(135deg,#1F6F5C,#2E9678);"></div>
+            <span class="product-card__badge">-20%</span>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Sac en cuir artisanal</h3>
+              <p class="product-card__seller">Atelier Nora</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">249 DH</span>
+                <button class="btn btn--icon" aria-label="Ajouter au panier">+</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__image" style="background:linear-gradient(135deg,#E2A73E,#F0C57A);"></div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Lampe céramique faite main</h3>
+              <p class="product-card__seller">Terre &amp; Lumière</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">180 DH</span>
+                <button class="btn btn--icon" aria-label="Ajouter au panier">+</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__image" style="background:linear-gradient(135deg,#4A5750,#7C8A82);"></div>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Montre vintage reconditionnée</h3>
+              <p class="product-card__seller">Rétro Time</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">590 DH</span>
+                <button class="btn btn--icon" aria-label="Ajouter au panier">+</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__image" style="background:linear-gradient(135deg,#16513F,#1F6F5C);"></div>
+            <span class="product-card__badge">Nouveau</span>
+            <div class="product-card__body">
+              <h3 class="product-card__title">Plaid tissé main</h3>
+              <p class="product-card__seller">Laine &amp; Co</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">120 DH</span>
+                <button class="btn btn--icon" aria-label="Ajouter au panier">+</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/utils.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/state.js"></script>
+  <script src="../js/guards.js"></script>
+  <script src="../js/components.js" defer></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/product.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
