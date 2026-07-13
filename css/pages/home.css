@@ -1,0 +1,68 @@
+/* ==========================================================================
+   home.css — Styles spécifiques à la page d'accueil (Hero Banner)
+   ========================================================================== */
+
+.hero {
+  background: linear-gradient(180deg, #E9EFE6 0%, var(--color-paper) 100%);
+  overflow: hidden;
+}
+
+.hero__inner {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: var(--space-5);
+  padding: var(--space-6) 0;
+  min-height: 480px;
+}
+
+.hero__eyebrow {
+  display: inline-block;
+  background: var(--color-accent);
+  color: var(--color-ink);
+  font-size: 0.75rem; font-weight: 700;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  margin-bottom: var(--space-2);
+}
+
+.hero__title {
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  color: var(--color-ink);
+  margin-bottom: var(--space-2);
+}
+
+.hero__subtitle {
+  font-size: 1.05rem;
+  color: var(--color-ink-soft);
+  max-width: 480px;
+  margin-bottom: var(--space-3);
+}
+
+.hero__actions { display: flex; gap: var(--space-2); flex-wrap: wrap; }
+
+/* Visuel du hero : cartes flottantes décoratives */
+.hero__visual {
+  position: relative;
+  height: 380px;
+}
+.hero__card {
+  position: absolute;
+  width: 130px; height: 130px;
+  border-radius: var(--radius-lg);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2.5rem;
+  box-shadow: var(--shadow-md);
+}
+.hero__card--1 { background: var(--color-brand); top: 10%; left: 15%; animation: float 5s ease-in-out infinite; }
+.hero__card--2 { background: var(--color-accent); top: 40%; left: 45%; width: 160px; height: 160px; animation: float 6s ease-in-out infinite 0.5s; }
+.hero__card--3 { background: var(--color-surface); border: 1px solid var(--color-line); top: 5%; left: 60%; animation: float 4.5s ease-in-out infinite 1s; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-14px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__card { animation: none; }
+}
