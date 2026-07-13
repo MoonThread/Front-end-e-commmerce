@@ -48,3 +48,18 @@
   .footer__inner { grid-template-columns: 1fr; text-align: center; }
   .footer__col ul { align-items: center; }
 }
+
+/* ---------------- Filtres & Pagination — Mobile ---------------- */
+@media (max-width: 640px) {
+  .filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+    -webkit-overflow-scrolling: touch;
+  }
+  .filter-btn { flex-shrink: 0; }
+
+  .product-search-bar { max-width: 100%; }
+
+  .page-btn { min-width: 36px; height: 36px; font-size: 0.85rem; }
+}

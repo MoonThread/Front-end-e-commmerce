@@ -157,3 +157,73 @@
   text-align: center; padding: var(--space-2);
   font-size: 0.8rem; color: #A9B3A6;
 }
+
+/* ---------- Filtres (page Produits) ---------- */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: var(--space-4);
+}
+.filter-btn {
+  padding: 0.5rem 1.1rem;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  background: var(--color-surface);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-ink-soft);
+  transition: all 0.15s ease;
+}
+.filter-btn:hover { border-color: var(--color-brand); color: var(--color-brand); }
+.filter-btn--active {
+  background: var(--color-brand);
+  border-color: var(--color-brand);
+  color: #fff;
+}
+
+.results-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-3);
+  color: var(--color-ink-soft);
+  font-size: 0.9rem;
+}
+
+.product-search-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  padding: 0.6rem 1rem;
+  margin-bottom: var(--space-3);
+  max-width: 420px;
+}
+.product-search-bar input { flex: 1; border: none; background: transparent; font-family: var(--font-body); }
+.product-search-bar input:focus { outline: none; }
+
+/* ---------- Pagination ---------- */
+.pagination {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: var(--space-5);
+}
+.page-btn {
+  min-width: 40px;
+  height: 40px;
+  padding: 0 0.75rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  font-weight: 600;
+  color: var(--color-ink);
+  transition: all 0.15s ease;
+}
+.page-btn:hover:not(:disabled) { border-color: var(--color-brand); color: var(--color-brand); }
+.page-btn--active { background: var(--color-brand); border-color: var(--color-brand); color: #fff; }
+.page-btn:disabled { opacity: 0.4; cursor: not-allowed; }
